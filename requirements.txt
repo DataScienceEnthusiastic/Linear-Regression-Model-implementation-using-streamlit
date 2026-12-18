@@ -1,0 +1,7 @@
+# Dependencies actually imported by app.py and the training notebook.
+# scikit-learn is required at runtime to unpickle model.pkl, even though
+# app.py does not import it directly.
+streamlit>=1.30
+pandas>=1.5
+numpy>=1.24
+scikit-learn>=1.2

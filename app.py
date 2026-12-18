@@ -41,43 +41,43 @@ if st.button('Predict the price of the car '):
     input_data_model = pd.DataFrame([[name,year,km_driven,fuel,seller_type,transmission,owner,mileage,engine,max_power,seats]], columns=['name','year','km_driven','fuel','seller_type','transmission','owner','mileage','engine','max_power','seats'])
     
 
-owner_dict = {
+    owner_dict = {
     'First Owner':1 ,'Second Owner':2, 'Third Owner':3,'Fourth & Above Owner':4,'Test Drive Car':5
-}
+    }
 
-#Or
-input_data_model['owner'].replace(owner_dict, inplace=True)
+    #Or
+    input_data_model['owner'].replace(owner_dict, inplace=True)
 
 
-seller_type_dict = {
+    seller_type_dict = {
     'Individual':1 ,'Dealer':2, 'Trustmark Dealer':3
-}
+    }
 
-#Or
-input_data_model['seller_type'].replace(seller_type_dict, inplace=True)
+    #Or
+    input_data_model['seller_type'].replace(seller_type_dict, inplace=True)
 
 
 
-fuel_dict = {
+    fuel_dict = {
     'Diesel':1, 'Petrol':2, 'LPG':3, 'CNG':4
-}
+    }
 
-#Or
-input_data_model['fuel'].replace(fuel_dict, inplace=True)
+    #Or
+    input_data_model['fuel'].replace(fuel_dict, inplace=True)
 
 
-transmission_dict = {
+    transmission_dict = {
     'Manual':1,'Automatic':2
-}
+    }
 
-#Or
-input_data_model['transmission'].replace(transmission_dict, inplace=True)
+    #Or
+    input_data_model['transmission'].replace(transmission_dict, inplace=True)
 
 
 
-import pandas as pd
+    import pandas as pd
 
-replacement_dict = {
+    replacement_dict = {
     'Maruti': 1, 'Skoda': 2, 'Honda': 3, 'Hyundai': 4, 'Toyota': 5,
     'Ford': 6, 'Renault': 7, 'Mahindra': 8, 'Tata': 9, 'Chevrolet': 10,
     'Datsun': 11, 'Jeep': 12, 'Mercedes-Benz': 13, 'Mitsubishi': 14,
@@ -85,20 +85,20 @@ replacement_dict = {
     'Jaguar': 20, 'Land': 21, 'MG': 22, 'Volvo': 23, 'Daewoo': 24,
     'Kia': 25, 'Fiat': 26, 'Force': 27, 'Ambassador': 28, 'Ashok': 29,
     'Isuzu': 30, 'Opel': 31
-}
+    }
 
-# Correct and efficient replacement
-#cars_data['name'] = cars_data['name'].map(replacement_dict)
+    # Correct and efficient replacement
+    #cars_data['name'] = cars_data['name'].map(replacement_dict)
 
-#Or
-input_data_model['name'].replace(replacement_dict, inplace=True)
-
-
+    #Or
+    input_data_model['name'].replace(replacement_dict, inplace=True)
 
 
 
-#st.write(input_data_model)
 
-car_price = model.predict(input_data_model)
 
-st.markdown('Car price as per prediction is going to be : '+ str(car_price[0]))
+    #st.write(input_data_model)
+
+    car_price = model.predict(input_data_model)
+
+    st.markdown('Car price as per prediction is going to be : '+ str(car_price[0]))
